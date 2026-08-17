@@ -1,0 +1,19 @@
+{
+  "name": "projectservice-sizelimit-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "lint": "eslint src/target.ts",
+    "lint:big": "eslint src/target.ts"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "8.67.0",
+    "@typescript-eslint/parser": "8.67.0",
+    "eslint": "10.8.1",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "typescript-eslint": "^8.67.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowJs": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "strict": true
+    // Uncomment to lift TypeScript's 20MB non-TypeScript program budget:
+    // "disableSizeLimit": true
+  },
+  "include": ["src/**/*"]
+}
